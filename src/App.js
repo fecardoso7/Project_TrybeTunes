@@ -11,8 +11,7 @@ import NotFound from './pages/NotFound';
 class App extends React.Component {
   render() {
     return (
-      <>
-        <p>TrybeTunes</p>
+      <div>
         <Switch>
           <Route exact path="/search" component={ Search } />
           <Route exact path="/album/:id" component={ Album } />
@@ -22,7 +21,7 @@ class App extends React.Component {
           <Route exact path="/" component={ Login } />
           <Route path="*" component={ NotFound } />
         </Switch>
-      </>
+      </div>
     );
   }
 }
