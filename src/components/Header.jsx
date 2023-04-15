@@ -33,6 +33,8 @@ class Header extends Component {
           { loading ? <Loading /> : userName }
         </div>
         <Link to="/search" data-testid="link-to-search">Pesquisa</Link>
+        <Link to="/favorites" data-testid="link-to-favorites">Músicas Favoritas</Link>
+        <Link to="/profile" data-testid="link-to-profile">Perfil</Link>
       </header>
     );
   }
